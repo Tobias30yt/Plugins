@@ -1,0 +1,15 @@
+# Konfiguration für das Report-Plugin
+
+tablist:
+  header:
+    - '&7'
+    - '&5&lMidnite&d&lSMP'
+    - ''
+    - '&7Willkommen, &b{player}'
+    - '&7'
+  footer:
+    - '&7'
+    - '&7Online: &b{online}&8/&b{max_players}   &7Ping: {ping_color}{ping}ms'
+    - ''
+    - '&9Discord: &fdiscord.gg/jf83c8yUNX'
+    - '&7'

@@ -1,0 +1,114 @@
+name: reports
+version: 1.0.0
+main: de.tobias30.reports.Reports
+api-version: '1.21'
+author: Tobias30
+description: Made with effort by Tobias30
+
+commands:
+  report:
+    description: Reporte einen Spieler
+    usage: /report
+  reports:
+    description: Oeffnet die Admin Report GUI
+    usage: /reports
+    permission: reports.admin
+  chatlogs:
+    description: Oeffnet die Chatlog GUI
+    usage: /chatlogs
+    permission: reports.admin
+  ban:
+    description: Bannt einen Spieler permanent
+    usage: /ban <player> <reason>
+    permission: reports.punish.ban
+  tempban:
+    description: Bannt einen Spieler temporaer
+    usage: /tempban <player> <time> <reason>
+    permission: reports.punish.tempban
+  mute:
+    description: Mutet einen Spieler permanent
+    usage: /mute <player> <reason>
+    permission: reports.punish.mute
+  tempmute:
+    description: Mutet einen Spieler temporaer
+    usage: /tempmute <player> <time> <reason>
+    permission: reports.punish.tempmute
+  unban:
+    description: Entbannt einen Spieler
+    usage: /unban <player>
+    permission: reports.punish.unban
+  unmute:
+    description: Entmutet einen Spieler
+    usage: /unmute <player>
+    permission: reports.punish.unmute
+  kick:
+    description: Kickt einen Spieler
+    usage: /kick <player> <reason>
+    permission: reports.punish.kick
+  warn:
+    description: Verwarnt einen Spieler
+    usage: /warn <player> <reason>
+    permission: reports.punish.warn
+  warnings:
+    description: Zeigt Warnungen eines Spielers
+    usage: /warnings <player>
+    permission: reports.punish.warnings
+  history:
+    description: Zeigt Punishment-History eines Spielers
+    usage: /history <player>
+    permission: reports.punish.history
+  adminbmenu:
+    description: Oeffnet das Admin-Bestrafungsmenue (Spieler zuerst)
+    usage: /adminbmenu
+    permission: reports.adminmenu
+  admincommands:
+    description: Oeffnet das Admin-Bestrafungsmenue (Befehl zuerst)
+    usage: /admincommands
+    permission: reports.adminmenu
+  team:
+    description: Team-System Befehle
+    usage: /team
+  teams:
+    description: Durchsuche verfuegbare Teams
+    usage: /teams
+  teamcalls:
+    description: Zeige deine Einladungen an
+    usage: /teamcalls
+
+permissions:
+  reports.admin:
+    description: Zugriff auf Reports und Chatlogs
+    default: op
+  reports.punish.ban:
+    description: Darf /ban verwenden
+    default: op
+  reports.punish.tempban:
+    description: Darf /tempban verwenden
+    default: op
+  reports.punish.mute:
+    description: Darf /mute verwenden
+    default: op
+  reports.punish.tempmute:
+    description: Darf /tempmute verwenden
+    default: op
+  reports.punish.unban:
+    description: Darf /unban verwenden
+    default: op
+  reports.punish.unmute:
+    description: Darf /unmute verwenden
+    default: op
+  reports.punish.kick:
+    description: Darf /kick verwenden
+    default: op
+  reports.punish.warn:
+    description: Darf /warn verwenden
+    default: op
+  reports.punish.warnings:
+    description: Darf /warnings verwenden
+    default: op
+  reports.punish.history:
+    description: Darf /history verwenden
+    default: op
+  reports.adminmenu:
+    description: Zugriff auf /adminbmenu und /admincommands
+    default: op
